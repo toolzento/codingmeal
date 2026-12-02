@@ -1,0 +1,8 @@
+{
+  "name": "CODINGMEAL",
+  "description": "Learn. Practice. Earn. Grow. Structured coding courses, interactive playground, career roadmaps, projects, and coding competitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

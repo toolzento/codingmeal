@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODINGMEAL – Learn. Practice. Earn. Grow.</title>
+    <meta
+      name="description"
+      content="Master web development and programming with CODINGMEAL. Structured courses, an interactive coding playground, career roadmaps, real projects, and coding competitions."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CODINGMEAL" />
+    <meta property="og:title" content="CODINGMEAL – Learn. Practice. Earn. Grow." />
+    <meta
+      property="og:description"
+      content="Master web development and programming with CODINGMEAL. Structured courses, an interactive coding playground, career roadmaps, and real projects."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CODINGMEAL – Learn. Practice. Earn. Grow." />
+    <meta
+      name="twitter:description"
+      content="Master web development and programming with structured courses, interactive coding labs, career roadmaps, and real-world projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "CODINGMEAL",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "description": "Structured coding education platform featuring interactive courses, a live code playground, career roadmaps, project hubs, and developer leaderboards.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('codingmeal_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-slate-900 dark:bg-[#0B0F17] dark:text-slate-100 antialiased selection:bg-orange-500/20 selection:text-orange-600 dark:selection:text-orange-400">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

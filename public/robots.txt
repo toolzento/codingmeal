@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /teacher
+Disallow: /dashboard
+Disallow: /settings
+Disallow: /notifications
+
+Sitemap: https://codingmeal.pages.dev/sitemap.xml
